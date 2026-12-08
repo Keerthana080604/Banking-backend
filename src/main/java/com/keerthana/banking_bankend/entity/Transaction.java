@@ -4,6 +4,7 @@ package com.keerthana.banking_bankend.entity;
 import jakarta.persistence.*;
 import java.math.BigDecimal;
 
+//Adding change since experimenting on branch
 @Entity
 @Table(name = "transactions")
 public class Transaction {
